@@ -127,7 +127,9 @@ using my_list3 = brigand::pop_back<my_list2, std::integral_constant<int, 2>>;
 
 ## Merging two lists
 
-If you have two lists, don't do complex manipulations! We have a meta function to allow you to merge them:
+If you have two lists, don't do complex manipulations! 
+
+There is a meta function perfectly suited for the job:
 
 ```cpp
 #include <brigand/sequences/list.hpp>
