@@ -1,5 +1,5 @@
 Brigand documentation 
 
 * [Home](https://github.com/edouarda/brigand/wiki)
-* [Primer](https://github.com/edouarda/brigand/wiki/Primer)
+* [Introduction](https://github.com/edouarda/brigand/Introduction)
 * [Reference](https://github.com/edouarda/brigand/wiki/Reference)
