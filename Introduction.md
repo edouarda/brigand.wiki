@@ -9,9 +9,9 @@ Brigand requires a C++ 11 compiler, make sure you compiler supports C++ 11 featu
 
 ## How do I create a list of types?
 
-A list of types has no runtime footprint and is your basic tool for most metaprogramming tasks. We provide you with a list that supports efficient insertion at the end and the beginning of the list.
+A list of types has no runtime footprint and is your basic tool for most metaprogramming tasks. We provide you with a sequence named ```brigand::list``` that supports all basic operations you expect from a sequence.
 
-The most simple list, is the empty list:
+Let's start simple, with an empty list:
 
 ```cpp
 #include <brigand/sequences/list.hpp>
@@ -19,9 +19,9 @@ The most simple list, is the empty list:
 using empty_list = brigand::list<>;
 ```
 
-There is a predefined empty list which is ```brigand::empty_sequence```.
+We predefined for you an empty list for clarity: ```brigand::empty_sequence```.
 
-Let's create a list of type that contains a bool, an integer and a pointer to a string.
+We will now create a list of type that contains a bool, an integer and a pointer to a string of characters.
 
 ```cpp
 #include <brigand/sequences/list.hpp>
@@ -29,7 +29,7 @@ Let's create a list of type that contains a bool, an integer and a pointer to a 
 using my_list = brigand::list<bool, int, char *>;
 ```
 
-Thanks to the usage of variadic templates, Brigand has no practical limit to the number of items in a list. There is also no restriction to the type that may go in a list, as long as it's properly defined.
+Thanks to the usage of variadic templates, Brigand has no practical limit to the number of items in a list. There is also no restriction to the type that may go in a list, as long as it's properly defined. Gentlemen: start your compilers!
 
 ## Accessing elements in a list
 
@@ -60,7 +60,7 @@ using my_list = brigand::list<bool, int, char *>;
 // e1 is 'int'
 using e1 = brigand::at<my_list, std::integral_constant<int, 1>>;
 
-// you might want to use the convenience function
+// you might want to use the convenience function at_c
 using e1bis = brigand::at_c<my_list, 1>;
 ```
 
@@ -123,6 +123,24 @@ using my_list2 = brigand::push_back<my_list, short, long>;
 
 // my_list3 is 'bool, int, char *'
 using my_list3 = brigand::pop_back<my_list2, std::integral_constant<int, 2>>;
+```
+
+## Merging two lists
+
+If you have two lists, don't do complex manipulations! We have a meta function to allow you to merge them:
+
+```cpp
+#include <brigand/sequences/list.hpp>
+#include <brigand/sequences/append.hpp>
+
+struct proton {};
+struct neutron {};
+
+using deuterium = brigand::list<proton, neutron>;
+using tritium = brigand::list<proton, neutron, neutron>;
+
+// omg will contain 'proton, neutron, proton, neutron, neutron'
+using omg = brigand::append<deuterium, tritium>;
 ```
 
 ## Transforming a list of types
