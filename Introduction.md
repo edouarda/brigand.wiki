@@ -177,7 +177,7 @@ using my_variant = brigand::as_variant<my_list>;
 my_variant v;
 ```
 
-# Everything we saw, work on any type
+# Everything we saw, works on any type
 
 One of the greatest strength of Brigand is that it works on list of types. We give you the ```brigand::list``` but anything which is a list of types will work with our meta functions and algorithms...
 
