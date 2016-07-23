@@ -1,20 +1,37 @@
-# What is Brigand ?
+# What is Brigand?
 
 Brigand is a light-weight, fully functional, instant-compile time C++ 11 meta-programming library.
 
-# License
+Meta-programming libraries are extremly useful to library authors as they enable them to deliver more features with less code. They also find application in projects where performance and productivity are important.
 
-Brigand is copyright Edouard Alligand and Joel Falcou and distributed under the [Boost Software License version 1.0](http://boost.org/LICENSE_1_0.txt).
+# What can you do with brigand?
+
+Here are a couple of ideas:
+
+ * Create a tuple from a list of types and then transform it into a variant
+ * Look for the presence of a type in a tuple and get its index
+ * Sort a list of types
+ * Advanced static assertion with arithmetics and complex functions
+ * Go through a list of time and perform a runtime action for each type
+ * And much more
+
+Long story short: everything you could do with Boost.MPL, you can do it with Brigand, except it requires less code and compiles much faster.
+
+# Tutorials
+
+ * [Introduction]
+
+# Full reference documentation
+
+*Work in progress*
+
+For further information, read the full [reference documentation](Reference).
 
 # Objectives
 
  * Simple, focused and powerful
  * Support a wide range of compilers and platforms, including the two latest release of Visual Studio
  * Instant-compilation, no more excuse for getting an espresso!
-
-# Full reference documentation
-
-For further information, read the full [reference documentation](Reference).
 
 # Supported compilers
 
@@ -36,4 +53,10 @@ Quel canaillou ce brigand.
 
 We'd like to thank the following contributors:
 
+ * Odin Holmes
+ * Marek Kurdej
  * Jonathan Poelen
+
+# License
+
+Brigand is copyright Edouard Alligand and Joel Falcou and distributed under the [Boost Software License version 1.0](http://boost.org/LICENSE_1_0.txt).
