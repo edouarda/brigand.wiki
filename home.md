@@ -19,7 +19,7 @@ Long story short: everything you could do with Boost.MPL, you can do it with Bri
 
 # Tutorials
 
- * [Introduction]
+ * [Introduction](Introduction)
 
 # Full reference documentation
 
