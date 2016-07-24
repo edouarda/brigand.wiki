@@ -161,13 +161,13 @@ You may find list of types to have limited usage in themselves, we will see late
 using my_list = brigand::list<bool, int, std::string>;
 using my_tuple = brigand::as_tuple<my_list>;
 
-// t is std::tuple<bool, int, std::string>
+// the type of t is std::tuple<bool, int, std::string>
 my_tuple t;
 ```
 
-Combined with the possibility to add (and remove) types from a list, this enable you to create and validate the list of types that go in a tuple at compile time.
+Combined with the possibility to add (and remove) types from a list, this enables you to create and validate the list of types that go in a tuple at compile time.
 
-Brigand also supports other types such as Boost.Variant:
+Brigand also supports conversion to other types such as Boost.Variant:
 
 ```cpp
 #include <brigand/sequences/list.hpp>
@@ -177,7 +177,7 @@ Brigand also supports other types such as Boost.Variant:
 using my_list = brigand::list<bool, int, std::string>;
 using my_variant = brigand::as_variant<my_list>;
 
-// v is boost::variant<bool, int, std::string>
+// the type of v is boost::variant<bool, int, std::string>
 my_variant v;
 ```
 
