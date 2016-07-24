@@ -1,6 +1,6 @@
 # Crossing the chasm
 
-You often want the list of types you manipulate to produce effects at *runtime*. Yes, writing static assertions is nice and useful, but what about doing something at *runtime* which is based on a list of types generated at *compile time*.
+You often want the list of types you manipulate to produce effects at *runtime*. Yes, writing static assertions is nice and useful, but what about doing something at *runtime* which is based on a list of types generated at *compile time*?
 
 In this tutorial we will see how you can execute code at runtime based on a list of types.
 
