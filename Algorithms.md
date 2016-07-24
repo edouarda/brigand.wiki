@@ -170,7 +170,7 @@ using sorted_list = brigand::sort<type_list,
 
 # An even beefier sort
 
-What about sort types by the value of one of their member who is an intergral constant?
+What about sorting types based on the value of a member?
 
 ```cpp
 #include <brigand/sequences/list.hpp>
