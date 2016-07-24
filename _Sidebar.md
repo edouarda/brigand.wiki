@@ -1,5 +1,6 @@
 Brigand documentation 
 
 * [Home](Home)
-* [Introduction](Introduction)
+* Tutorials
+** [Introduction](Introduction)
 * [Reference](reference)
