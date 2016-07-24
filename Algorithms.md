@@ -10,6 +10,8 @@ Imagine you'd like to make a static assertion if a list of type contains the typ
 
 The main difference is that ```brigand::find``` works more like ```std::find_if```. In addition, ```brigand::find``` returns the collection pointing to the first matching element (or an empty collection if no match is found). This might sound weird at first, but you will see later it has a lot of advantages.
 
+> In other words, algorithms in Brigand are range based, not iterator based.
+
 Let's first look for bool inside ```my_list```:
 
 ```cpp
@@ -100,3 +102,12 @@ using ptr_list = brigand::transform<vanilla_list, std::add_pointer<brigand::_1>>
 ```
 
 As you can see we made sure Brigand interfaces well with the existing C++ 11 type utilities.
+
+There are many other algorithms in brigand, the [reference](reference) contains the complete list. All algorithms work with the following logic:
+
+ * Algorithms work on a list of types
+ * Algorithms expect a lambda
+ * Algorithms return a range, not an iterator
+
+# Sorting a list of types
+
