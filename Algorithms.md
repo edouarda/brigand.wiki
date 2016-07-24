@@ -111,3 +111,95 @@ There are many other algorithms in brigand, the [reference](reference) contains 
 
 # Sorting a list of types
 
+Sorting types might sound like a peculiar idea at first, but the day you will need it, you will be glad it exists!
+
+Like ```std::sort```, ```brigand::sort``` will apply ```brigand::less``` on your types collection. You can use it to order an integral list:
+
+```cpp
+#include <brigand/algorithms/sort.hpp>
+#include <brigand/functions/comparison/less.hpp>
+
+using my_list = std::integral_list<int, 3, 1, 4, 1, 5, 9, 2, 6, 5, 3>;
+
+// sorted_list will be '1, 1, 2, 3, 3, 4, 5, 5, 6, 9' 
+using sorted_list = brigand::sort<my_list>;
+```
+
+What if you want to store in reverse order? We have you covered.
+
+```cpp
+#include <brigand/algorithms/sort.hpp>
+#include <brigand/functions/comparison/greater.hpp>
+
+using my_list = std::integral_list<int, 3, 1, 4, 1, 5, 9, 2, 6, 5, 3>;
+
+// sorted_list will be '9, 6, 5, 5, 4, 3, 3, 2, 1, 1' 
+using sorted_list = brigand::sort<my_list, brigand::quote<brigand::greater>>;
+```
+
+See how we use ```brigand::quote```to pass the functor to ```brigand::sort```? That's quicker than typing 
+
+```cpp
+using sorted_list = brigand::sort<my_list, brigand::greater<brigand::_1, brigand::_2>>;
+```
+
+Since we don't do anything special with the parameters, it's safer and more convenient to just "quote" the meta-function and pass it to the algorithm. Without the call to ```brigand::quote``` the code will not compile.
+
+```cpp
+// will not compile
+using sorted_list = brigand::sort<my_list, brigand::greater>;
+```
+
+Indeed, the compiler expects two parameters to ```brigand::greater```. ```brigand::quote``` is way to say "Don't compile this right now, I'll instanciate it later".
+
+# A more beefy sort
+
+What about sorting types by their ascending size? Sounds crazy? Perfect.
+
+```cpp
+#include <brigand/sequences/list.hpp>
+#include <brigand/algorithms/sort.hpp>
+#include <brigand/functions/misc/sizeof.hpp>
+
+using type_list = brigand::list<double, short, char, int>;
+
+// sorted_list will be 'char, short, int, double'
+using sorted_list = brigand::sort<type_list,
+    brigand::less<brigand::sizeof_<brigand::_1>, brigand::sizeof_<brigand::_2>>>;
+```
+
+# An even beefier sort
+
+What about sort types by the value of one of their member who is an intergral constant?
+
+```cpp
+#include <brigand/sequences/list.hpp>
+#include <brigand/algorithms/sort.hpp>
+
+struct type_one
+{
+   using id = std::integral_constant<int, 1>;
+};
+
+struct type_two
+{
+   using id = std::integral_constant<int, 2>;
+};
+
+struct type_three
+{
+
+   using id = std::integral_constant<int, 3>;
+};
+
+using my_list = brigand::list<type_three, type_one, type_two>;
+
+template <typename Left, typename Right>
+using compare_ids = brigand::less<typename Left::id, typename Right::id>;
+
+using sorted_list = brigand::sort<my_list, brigand::quote<compare_ids>>;
+```
+
+You can notice that we've done something a bit different here. Because the comparison meta function is non-trivial, we wrote a custom meta-function that we then quoted.
+
+Brigand is a template metaprogramming library and as such it may make your compiler sweat a lot in most complex cases. Writing custom meta-functions will make your code easier for the programmer and the compiler!
