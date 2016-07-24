@@ -62,3 +62,27 @@ using find_result = brigand::find<my_list, std::is_floating_point<brigand::_1>>;
 ```
 
 There is no practical limit to what find takes as a parameter, it may be a very complex meta function.
+
+# Working on something else than brigand list
+
+In the introductory tutorial we told you that Brigand works on any variadic type, not just brigand list. It means that you can directly look for types in, let's say, a ```std::tuple```:
+
+```
+#include <brigand/algorithms/find.hpp>
+#include <tuple>
+#include <type_traits>
+
+using my_tuple = std::tuple<bool, float, int>;
+
+// find_result will be std::tuple<float, int>
+using find_result = brigand::find<my_tuple , std::is_floating_point<brigand::_1>>;
+
+// float_found will be std::true_type
+using float_found = brigand::found<find_result>;
+```
+
+This prevents you from transforming types and directly apply algorithms on the types you are working on.
+
+# Transforming a list of types
+
+We saw how to look for types within types, what about we transform a list of types into another list of types
