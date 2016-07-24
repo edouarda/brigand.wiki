@@ -175,6 +175,7 @@ What about sort types by the value of one of their member who is an intergral co
 ```cpp
 #include <brigand/sequences/list.hpp>
 #include <brigand/algorithms/sort.hpp>
+#include <type_traits>
 
 struct type_one
 {
