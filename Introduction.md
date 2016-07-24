@@ -1,9 +1,13 @@
 
 # How to use
 
-Brigand is header-only, to use it in your project you need to specify the path to the brigand include directory. No linking necessary. We also have a tool to generate a single header that contains the whole brigand library for convenient in the script directory.
+Brigand is a header-only library.
 
-Brigand requires a C++ 11 compiler, make sure you compiler supports C++ 11 features and that they are enabled.
+To use it in your project you need but to specify the path to the brigand include directory, there is no linking step.
+
+For convenience purposes we wrote a tool that assembles all the brigand include files into a single file. The Python script is available [here](https://github.com/edouarda/brigand/blob/master/script/embed.py).
+
+Brigand **requires** a C++ 11 compiler, the list of supported compilers is available [here](home# Supported compilers).
 
 # Let's get started
 
