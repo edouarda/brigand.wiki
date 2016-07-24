@@ -12,7 +12,7 @@ The main difference is that ```brigand::find``` works more like ```std::find_if`
 
 Let's first look for bool inside ```my_list```:
 
-```
+```cpp
 #include <brigand/sequences/list.hpp>
 #include <brigand/algorithms/find.hpp>
 #include <type_traits>
@@ -27,7 +27,7 @@ Not unlinke ```std::find_if```, ```brigand::find``` requires a meta function to 
 
 But what we want is to do a static assert if the type is present, how to do that? We have the ```found``` helper function for that effect.
 
-```
+```cpp
 #include <brigand/sequences/list.hpp>
 #include <brigand/algorithms/find.hpp>
 #include <type_traits>
@@ -50,7 +50,7 @@ Note that the ```brigand::not_found``` helper function is also available.
 
 What if we don't want to look for a ```bool``` but for any floating type? We just need a different lambda!
 
-```
+```cpp
 #include <brigand/sequences/list.hpp>
 #include <brigand/algorithms/find.hpp>
 #include <type_traits>
@@ -67,7 +67,7 @@ There is no practical limit to what find takes as a parameter, it may be a very 
 
 In the introductory tutorial we told you that Brigand works on any variadic type, not just brigand list. It means that you can directly look for types in, let's say, a ```std::tuple```:
 
-```
+```cpp
 #include <brigand/algorithms/find.hpp>
 #include <tuple>
 #include <type_traits>
@@ -85,4 +85,18 @@ This prevents you from transforming types and directly apply algorithms on the t
 
 # Transforming a list of types
 
-We saw how to look for types within types, what about we transform a list of types into another list of types
+We saw how to look for types within types, what about we transform a list of types into another list of types?
+
+Imagine we have a list of ```char, bool, int``` and we would like to have a list of ```char *, bool *, int *```. The ```brigand::transform``` algorithm is what you are looking for!
+
+```cpp
+#include <brigand/sequences/list.hpp>
+#include <brigand/algorithms/transform.hpp>
+#include <type_traits>
+
+using vanilla_list = brigand::list<char, bool, int>;
+// ptr list will be 'char *, bool *, int *'
+using ptr_list = brigand::transform<vanilla_list, std::add_pointer<brigand::_1>>;
+```
+
+As you can see we made sure Brigand interfaces well with the existing C++ 11 type utilities.
