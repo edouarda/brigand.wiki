@@ -2,7 +2,7 @@
 
 Brigand is a light-weight, fully functional, instant-compile time C++ 11 meta-programming library.
 
-Meta-programming libraries are extremly useful to library authors as they enable them to deliver more features with less code. They also find application in projects where performance and productivity are important.
+Meta-programming libraries are extremely useful to library authors as they enable them to deliver more features with less code. They also find application in projects where performance and productivity are important.
 
 # What can you do with brigand?
 
@@ -12,10 +12,10 @@ Here are a couple of ideas:
  * Look for the presence of a type in a tuple and get its index
  * Sort a list of types
  * Advanced static assertion with arithmetics and complex functions
- * Go through a list of time and perform a runtime action for each type
+ * Go through a list of types and perform a runtime action for each type
  * And much more
 
-Long story short: everything you could do with Boost.MPL, you can do it with Brigand, except it requires less code and compiles much faster.
+Long story short: everything you could do with Boost.MPL, you can do with Brigand, except it requires less code and compiles much faster.
 
 # Tutorials
 
@@ -39,7 +39,7 @@ For further information, read the full [reference documentation](Reference).
 
 Brigand **requires** a C++ 11 compiler.
 
-Brigand is built and tested after each release against clang, gcc and Visual Studio. We have tested that currently Brigand supports:
+Brigand is built and tested before each release against clang, gcc and Visual Studio. We have tested that currently Brigand supports:
 
  * clang 3.4 and upward
  * GCC 4.8 and upward
