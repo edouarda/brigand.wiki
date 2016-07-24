@@ -5,4 +5,4 @@ Brigand documentation
     * [Introduction](Introduction)
 * [Reference](reference)
 * [Compatibilities](Home#compatibilities)
-* [License](Home#license]
+* [License](Home#license)
