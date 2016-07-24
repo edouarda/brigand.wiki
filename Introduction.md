@@ -7,7 +7,7 @@ To use it in your project you need but to specify the path to the brigand includ
 
 For convenience purposes we wrote a tool that assembles all the brigand include files into a single file. The Python script is available [here](https://github.com/edouarda/brigand/blob/master/script/embed.py).
 
-Brigand **requires** a C++ 11 compiler, the list of supported compilers is available [here](home#Compatibilities).
+Brigand **requires** a C++ 11 compiler, the list of supported compilers is available [here](home#compatibilities).
 
 # Let's get started
 
