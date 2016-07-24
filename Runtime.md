@@ -60,3 +60,36 @@ int main(int, char **)
 }
 ```
 
+# What does for_each return?
+
+```brigand::for_each``` returns the updated functor of the operation, not unlike ```std::for_each```. 
+
+For example:
+
+```cpp
+#include <brigand/algorithms/for_each.hpp>
+#include <brigand/sequences/list.hpp>
+
+struct f
+{
+    template <typename U>
+    void operator(brigand::type_<U>)
+    {
+        acc += sizeof(U);
+        std::cout << typeid(T).name() << std::endl;
+    }
+
+    int acc{0};
+};
+
+int main(int, char **)
+{
+    // will print the types at runtime
+    // r contains the updated f
+    auto r = brigand::for_each<my_list>(f{});
+
+    std::cout << r.acc << std::endl;
+
+    return 0;
+}
+```
