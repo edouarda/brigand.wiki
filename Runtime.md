@@ -36,6 +36,8 @@ int main(int, char **)
 }
 ```
 
+> As you can see, the lambda will receive a ```brigand::type_<T>``` type and not directly a ```T``` type. Without that indirection, it would not be possible to iterate on a list that contains the ```void``` type.
+
 In C++ 14 you can even write:
 
 ```cpp
