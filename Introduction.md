@@ -89,7 +89,7 @@ using my_list3 = brigand::push_front<my_list2, bool>;
 
 The resulting list will be ```bool, bool, int, char *, char```.
 
-It's important to understand that in template metaprogramming, types are never updated in place. A meta function will return the result of your operation that you may want to "save" in another type.
+It's important to understand that in template metaprogramming, types are never updated in place. A meta function will return the result of your operation and you may want to "save" that result in another type.
 
 You could also write:
 
