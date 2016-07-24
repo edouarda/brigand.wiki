@@ -25,7 +25,7 @@ using my_list = brigand::list<int, bool, char>;
 using find_result = brigand::find<my_list, std::is_same<brigand::_1, bool>>;
 ```
 
-Not unlinke ```std::find_if```, ```brigand::find``` requires a meta function to perform the lookup. We wrote in that case a simple lambda that may remind you ```std::bind``` in the way it works.
+Not unlike ```std::find_if```, ```brigand::find``` requires a meta function to perform the lookup. We wrote in that case a simple lambda that may remind you ```std::bind``` in the way it works.
 
 But what we want is to do a static assert if the type is present, how to do that? We have the ```found``` helper function for that effect.
 
