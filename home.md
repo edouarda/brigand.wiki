@@ -33,7 +33,11 @@ For further information, read the full [reference documentation](Reference).
  * Support a wide range of compilers and platforms, including the two latest release of Visual Studio
  * Instant-compilation, no more excuse for getting an espresso!
 
-# Supported compilers
+# Compatibilities
+
+Brigand **requires** a C++ 11 compiler.
+
+Brigand is built and tested after each release against clang, gcc and Visual Studio. We have tested that currently Brigand supports:
 
  * clang 3.4 and upward
  * GCC 4.8 and upward
