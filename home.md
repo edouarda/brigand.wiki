@@ -1,4 +1,4 @@
-![A brigand](brigand.jpg)
+![A brigand](https://raw.githubusercontent.com/wiki/edouarda/brigand/brigand_small.jpg)
 
 # What is Brigand?
 
