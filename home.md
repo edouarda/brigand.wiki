@@ -1,3 +1,5 @@
+[A brigand](brigand.jpg)
+
 # What is Brigand?
 
 Brigand is a light-weight, fully functional, instant-compile time C++ 11 meta-programming library.
