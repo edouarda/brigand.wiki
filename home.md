@@ -1,4 +1,4 @@
-[A brigand](brigand.jpg)
+![A brigand](brigand.jpg)
 
 # What is Brigand?
 
