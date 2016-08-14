@@ -201,6 +201,6 @@ using compare_ids = brigand::less<typename Left::id, typename Right::id>;
 using sorted_list = brigand::sort<my_list, brigand::quote<compare_ids>>;
 ```
 
-You can notice that we've done something a bit different here. Because the comparison meta function is non-trivial, we wrote a custom meta-function that we then quoted.
+You can notice that we've done something a bit different here. Because the comparison meta function is non-trivial, we wrote a custom meta-function we then quoted.
 
 Brigand is a template metaprogramming library and as such it may make your compiler sweat a lot in most complex cases. Writing custom meta-functions will make your code easier for the programmer and the compiler!
