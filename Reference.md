@@ -78,12 +78,9 @@
 
  * [apply](functions.lambda.apply)
  * [bind](functions.lambda.bind)
- * [lambda](functions.lambda.lambda)
- * [protect](functions.lambda.protect)
- * [quote](functions.lambda.quote)
- * [substitute](functions.lambda.substitute)
- * [unpack](functions.lambda.unpack)
-
+ * [pin](functions.lambda.pin)
+ * [defer](functions.lambda.defer)
+ * [parent](functions.lambda.parent)
 
 ## Logical
 
