@@ -34,14 +34,14 @@ For further information, read the full [reference documentation](Reference).
 # Objectives
 
  * Simple, focused and powerful
- * Support a wide range of compilers and platforms, including the two latest release of Visual Studio
+ * Supports a wide range of compilers and platforms, including the two latest release of Visual Studio
  * Instant-compilation, no more excuse for getting an espresso!
 
 # Compatibilities
 
 Brigand **requires** a C++ 11 compiler.
 
-Brigand is built and tested before each release against clang, gcc and Visual Studio. We have tested that currently Brigand supports:
+Brigand is built and tested before each release against clang, gcc and Visual Studio. We have tested that Brigand  currently supports:
 
  * clang 3.4 and upward
  * GCC 4.8 and upward
@@ -51,9 +51,9 @@ Brigand is built and tested before each release against clang, gcc and Visual St
 
 Brigand was born out of the need to replace the venerable, but aging, [Boost.MPL](http://www.boost.org/doc/libs/1_58_0/libs/mpl/doc/) in [quasardb](https://www.quasardb.net).
 
-Because we may not have on all platforms a compiler capable of supporting [Hana](https://github.com/ldionne/hana), and after reading Peter Dimov's [Simple C++ 11 metaprogramming article](http://pdimov.com/cpp2/simple_cxx11_metaprogramming.html) (as well as Eric Niebler's [Tiny Metaprogramming Library](http://ericniebler.com/2014/11/13/tiny-metaprogramming-library/)) I realized the amount of work to write a fully-functional MPL was manageable.
+Because on all platforms we may not have a compiler capable of supporting [Hana](https://github.com/ldionne/hana), and after reading Peter Dimov's [Simple C++ 11 metaprogramming article](http://pdimov.com/cpp2/simple_cxx11_metaprogramming.html) (as well as Eric Niebler's [Tiny Metaprogramming Library](http://ericniebler.com/2014/11/13/tiny-metaprogramming-library/)) I realized the amount of work to write a fully-functional MPL was manageable.
 
-Joel told me that, at [Numscale](http://www.numscale.com/), they had exactly the same problem than us and Brigand was born.
+Joel told me that, at [Numscale](http://www.numscale.com/), they had exactly the same problem as us and Brigand was born.
 
 Quel canaillou ce brigand.
 
