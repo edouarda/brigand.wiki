@@ -45,7 +45,8 @@ Brigand is built and tested before each release against clang, gcc and Visual St
 
  * clang 3.4 and upward
  * GCC 4.8 and upward
- * Visual Studio 2013 Update 4 and upward
+ * Partial Visual Studio 2013 Update 4 support
+ * Visual Studio 2015 Update 3 and upward
 
 # History
 
