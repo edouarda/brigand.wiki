@@ -55,7 +55,7 @@ Brigand was born out of the need to replace the venerable, but aging, [Boost.MPL
 
 Because on all platforms we may not have a compiler capable of supporting [Hana](https://github.com/ldionne/hana), and after reading Peter Dimov's [Simple C++ 11 metaprogramming article](http://pdimov.com/cpp2/simple_cxx11_metaprogramming.html) (as well as Eric Niebler's [Tiny Metaprogramming Library](http://ericniebler.com/2014/11/13/tiny-metaprogramming-library/)) I realized the amount of work to write a fully-functional MPL was manageable.
 
-Joel told me that, at [Numscale](http://www.numscale.com/), they had exactly the same problem as us and Brigand was born.
+Joel told me that, at [Numscale](http://www.numscale.com/), they had exactly the same problem. Brigand was born.
 
 Quel canaillou ce brigand.
 
