@@ -37,7 +37,7 @@ But what we want is to do a static assert if the type is present, how to do that
 using my_list = brigand::list<int, bool, char>;
 
 // bool_found will be std::true_type
-using bool_found = brigand::found<brigand::find<my_list, std::is_same<brigand::_1, bool>>>;
+using bool_found = brigand::found<my_list, std::is_same<brigand::_1, bool>>;
 ```
 
 And you can now write the following static assertion:
